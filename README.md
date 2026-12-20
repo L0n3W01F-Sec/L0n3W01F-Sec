@@ -1,50 +1,63 @@
-# L0n3W01F-Sec
+<p align="center">
+  <img src="assets/wolf-banner.png" alt="Original emerald-lit black wolf cybersecurity banner" width="100%">
+</p>
 
-**Penetration Testing · Security Assessment · AI Security**
+<h1 align="center">L0n3W01F-Sec</h1>
+<p align="center"><strong>Penetration Testing · Security Assessment · AI Security</strong></p>
 
-Cybersecurity professional with an MSc in Cyber Security and practical experience in web application, API and infrastructure security assessments. I use this portfolio to document independent research, lab-based learning, and original security projects.
+```text
+$ whoami
+  Cybersecurity professional | MSc Cyber Security
+$ interests
+  Web/API security · Infrastructure security · AI security · ICS/IoT
+$ status
+  Building independent security projects and preparing for THM PT1
+```
 
-## Areas of focus
+## Featured projects
 
-| Domain | Focus |
+| Project | What you'll find |
 | --- | --- |
-| Application security | Web and API security, access control, authentication, session management and OWASP guidance |
-| Infrastructure security | Network protocols, vulnerability assessment, secure configurations and risk evaluation |
-| AI security | LLM and agent security, trust boundaries, governance and security evaluation |
-| Security reporting | Evidence handling, risk rating, remediation guidance and retesting |
-| Research | ICS/IoT security, digital forensics and security automation |
+| [**THM PT1 Handbook**](https://github.com/L0n3W01F-Sec/THM-PT1-Handbook) | Independent study companion aligned to the 2026 Junior Penetration Tester pathway, with visual quick sheets, a room checklist and offline reference. |
+| [**Web App Pentesting Notes**](https://github.com/L0n3W01F-Sec/web-app-pentesting-notes) | Visual study companion for the HackSmarter web application course, covering HTTP, identity, sessions, access control and reporting. |
+| [**CyberSecurity MSc Portfolio**](https://github.com/L0n3W01F-Sec/CyberSecurity-Msc-Portfolio) | Academic work and research spanning cybersecurity, digital forensics, secure systems and industrial security. |
 
-## Featured repositories
+## Expertise
 
-| Repository | Overview |
-| --- | --- |
-| [CyberSecurity-Msc-Portfolio](https://github.com/L0n3W01F-Sec/CyberSecurity-Msc-Portfolio) | Academic cybersecurity projects and research completed during my MSc. |
-| [web-app-pentesting-notes](https://github.com/L0n3W01F-Sec/web-app-pentesting-notes) | Independent notes and learning resources for web application security. |
+- **Application security:** Web and API assessment, HTTP analysis, identity, access control, OWASP.
+- **Infrastructure security:** Network protocols, vulnerability assessment, configuration review, risk evaluation.
+- **AI security:** LLM and agent trust boundaries, governance and evaluation.
+- **Security reporting:** Evidence handling, impact analysis, remediation and retesting.
+- **Research:** ICS/IoT security, digital forensics and security automation.
 
-## Tools and technologies
+## Toolkit
 
-- **Application security:** Burp Suite, OWASP ZAP, Caido
-- **Network and vulnerability assessment:** Nmap, Nessus, Wireshark
-- **Research and documentation:** Git, Markdown, Linux, Windows, OWASP, MITRE ATT&CK and MITRE ATLAS
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-101f1a?style=flat-square&logo=burpsuite&logoColor=70e5b3)
+![Caido](https://img.shields.io/badge/Caido-101f1a?style=flat-square&logoColor=70e5b3)
+![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-101f1a?style=flat-square)
+![Nmap](https://img.shields.io/badge/Nmap-101f1a?style=flat-square)
+![Nessus](https://img.shields.io/badge/Nessus-101f1a?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-101f1a?style=flat-square&logo=wireshark&logoColor=70e5b3)
+![Linux](https://img.shields.io/badge/Linux-101f1a?style=flat-square&logo=linux&logoColor=70e5b3)
+![Git](https://img.shields.io/badge/Git-101f1a?style=flat-square&logo=git&logoColor=70e5b3)
 
-## Learning and development
+## Learning and research
 
-- MSc in Cyber Security
+- MSc Cyber Security
 - Earned CEH v11 Master
-- Preparing for the TryHackMe Junior Penetration Tester (PT1) certification
-- Developing knowledge of Active Directory and AI security
+- Preparing for TryHackMe Junior Penetration Tester (PT1)
+- Developing Active Directory and AI security knowledge
 
-## Independent projects in development
+Planned projects: a separate CEH v11 study guide, a fictional-data VAPT reporting platform, and AI security governance research.
 
-- **THM PT1 Handbook** — syllabus-aligned, searchable study notes and reference material.
-- **CEH v11 Handbook** — an independent revision resource for the historical CEH v11 syllabus.
-- **VAPT Reporting Platform** — a reporting and remediation-tracking project built with fictional data.
-- **AI Security Framework** — research on risk assessment, governance and evaluation of AI systems.
+## Portfolio website
 
-## Responsible disclosure and research boundaries
+[Website source and local preview instructions](docs/README.md). Built as a static portfolio with a terminal-inspired dark theme.
 
-Projects in this portfolio are intended for education, defense and authorized security research. Any example findings or assessment data will use fictional or appropriately authorized lab environments. No confidential employer or client material, credentials, proprietary templates, or private assessment evidence belongs in this repository.
+## Research boundaries
+
+Independent educational projects and authorized security research only. No proprietary employer or client artifacts, credentials, confidential assessment data or actual exam material are included.
 
 ---
 
-*Learn continuously. Validate carefully. Document clearly.*
+<p align="center"><em>Learn continuously. Validate carefully. Document clearly.</em></p>
