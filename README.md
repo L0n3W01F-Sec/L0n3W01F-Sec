@@ -52,7 +52,9 @@ Planned projects: a separate CEH v11 study guide, a fictional-data VAPT reportin
 
 ## Portfolio website
 
-[Website source and local preview instructions](docs/README.md). Built as a static portfolio with a terminal-inspired dark theme.
+[**Visit my portfolio website**](https://l0n3w01f-sec.github.io/L0n3W01F-Sec/) — custom hacker-themed project showcase.
+
+[Website source and local preview instructions](docs/README.md).
 
 ## Research boundaries
 
