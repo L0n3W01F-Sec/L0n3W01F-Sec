@@ -1,18 +1,13 @@
 <p align="center">
-  <img src="assets/wolf-banner.png" alt="Original emerald-lit black wolf cybersecurity banner" width="100%">
+<a href="https://l0n3w01f-sec.github.io/L0n3W01F-Sec/"><img src="assets/wolf-banner.png" width="100%" alt="L0n3W01F-Sec — open my cybersecurity portfolio"></a>
 </p>
 
 <h1 align="center">L0n3W01F-Sec</h1>
-<p align="center"><strong>Penetration Testing · Security Assessment · AI Security</strong></p>
+<p align="center"><strong>Web & API security · Infrastructure · AI security</strong></p>
+<p align="center"><a href="https://l0n3w01f-sec.github.io/L0n3W01F-Sec/"><img src="https://img.shields.io/badge/Launch%20portfolio-70e3af?style=for-the-badge&logo=github&logoColor=071710" alt="Launch portfolio"></a></p>
+<p align="center"><a href="https://l0n3w01f-sec.github.io/L0n3W01F-Sec/">Portfolio website</a> · <a href="https://github.com/L0n3W01F-Sec/THM-PT1-Handbook/tree/main/room-cards">Room index</a> · <a href="https://tryhackme.com/p/L0n3W01F">TryHackMe</a></p>
 
-```text
-$ whoami
-  Cybersecurity professional | MSc Cyber Security
-$ interests
-  Web/API security · Infrastructure security · AI security · ICS/IoT
-$ status
-  Building independent security projects and preparing for THM PT1
-```
+I work on web, API and infrastructure security. I’m especially interested in how teams decide who can access sensitive data and which actions an AI agent can take without human approval.
 
 ## Featured projects
 
@@ -48,18 +43,5 @@ $ status
 - Preparing for TryHackMe Junior Penetration Tester (PT1)
 - Developing Active Directory and AI security knowledge
 
-Planned projects: a separate CEH v11 study guide, a fictional-data VAPT reporting platform, and AI security governance research.
 
-## Portfolio website
-
-[**Visit my portfolio website**](https://l0n3w01f-sec.github.io/L0n3W01F-Sec/) — custom hacker-themed project showcase.
-
-[Website source and local preview instructions](docs/README.md).
-
-## Research boundaries
-
-Independent educational projects and authorized security research only. No proprietary employer or client artifacts, credentials, confidential assessment data or actual exam material are included.
-
----
-
-<p align="center"><em>Learn continuously. Validate carefully. Document clearly.</em></p>
+[Website source and local preview](docs/README.md)
